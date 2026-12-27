@@ -514,6 +514,25 @@ za ~18 km bez PDV-a i otkupa. Kaljenje je slučajno, pa se cijena između pokret
 Nije uračunato: geologija i klizišta, regulacija Ljubine, Prva transverzala, sam aerodrom. Teren je
 površinski model od 30 m (u šumi viši od tla).
 
+## Koridor Sarajevo – Tuzla: autoput i pruga preko Nišića (`38_koridor_tuzla.py`, karta `38b_karta_koridor.py`)
+
+Trasa i profil optimizovani po dionicama (kao u 37). Autoput: Jošanica – Nišići – Olovo – Kladanj – Živinice; pruga:
+Semizovac – Živinice, a do Sarajeva i Tuzle postojećim prugama.
+
+| | dužina | tuneli | vijadukti | gradnja | ukupno bez PDV-a* | s PDV-om |
+|---|---|---|---|---|---|---|
+| autoput, 4 trake (≤ 5%, ~100 km/h) | 81,8 km | 8,3 km | 0,9 km | 1.762 mil. KM | ~2,7 mlrd. KM | ~3,2 mlrd. |
+| ista trasa kao 2+1 | 81,8 km | 8,3 km | 0,9 km | 921 | ~1,4 mlrd. | ~1,7 mlrd. |
+| pruga preko aerodroma (≤ 25‰, do 120 km/h, putnička) | 83,9 km | 18,8 km | 5,2 km | 1.435 | ~2,2 mlrd. | ~2,6 mlrd. |
+| pruga bez aerodroma (≤ 12,5‰, i teretna) | 78,7 km | 35,8 km (najduži 13,3) | 1,9 km | 1.831 | ~2,8 mlrd. | ~3,3 mlrd. |
+
+\* gradnja + 15% nerazrađeno + 12% projekat/nadzor/otkup + 20% rezerva. Orijentiri: susjedne poddionice Koridora Vc
+14–22 mil. €/km bez PDV-a (naš autoput ~17); nova pruga Divača – Koper ~1,15 mlrd. € za 27,1 km s 20,5 km tunela, pa je
+cijena naših željezničkih tunela vjerovatno preniska (gornja procjena pruge ~3,1 mlrd. KM bez PDV-a).
+PGDS 2021 (JP Ceste FBiH) na M18: Stupari 5.303, Živinice-jug 12.191, Semizovac 15.943 vozila dnevno.
+Nije riješeno: obje trase prema Olovu prolaze ispod južnog dijela piste (natkriveni usjek/tunel ili obilazak ~1 km);
+prelomi profila u tunelima (odvodnja); geologija; modernizacija postojećih pruga; vozovi.
+
 ## Google Places (`12_google_places.py`, opcionalno)
 
 Nearby Search (New) za tipove supermarket, grocery_store, convenience_store, market, food_store u
