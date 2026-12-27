@@ -493,6 +493,27 @@ sjever–jug na Nišićima dobro usmjerena: čak i uz vjetar s Bjelašnice bila 
 Nišići (945 m, otvorena visoravan) su između ta dva režima; stvarnu brzinu, udare i turbulenciju
 s rubova visoravni treba izmjeriti na lokaciji. SYNOP za 2021–2025 nije potpun (OGIMET ograničava broj zahtjeva).
 
+## Brza cesta do aerodroma na Nišićima (`37_cesta_nisici.py`, karta `37b_karta_nisici.py`)
+
+Danas Marijin Dvor – Nišići (lokacija piste): 45,7 km, 55 min bez gužve (OSRM; A1 do petlje Jošanica, pa M18).
+Trasa i uzdužni profil optimizovani zajedno od petlje Jošanica do terminala zapadno od piste
+(nagib ≤ 5%, ciljani R ≥ 300 m, kota ≤ ~1.000 m); zračna linija je 21–22 km. Profil 2+1 (13 m).
+
+| | A: prošireni koridor M18 | B: nova trasa mimo M18 |
+|---|---|---|
+| dužina | 24,5 km | 24,4 km |
+| tuneli / vijadukti | 0,1 / 0,4 km | 1,8 / 1,0 km |
+| zgrada u pojasu (> 60 m²) | 82 (53) | 23 (14) |
+| gradnja po jediničnim cijenama | 192 mil. KM | 283 mil. KM |
+| + nerazrađeno 15%, projekat/nadzor/otkup 12%, rezerva 20% | 297 mil. KM | 437 mil. KM |
+| s PDV-om 17% | ~350 mil. KM | ~510 mil. KM |
+| ista trasa s četiri trake, s PDV-om | ~600 mil. KM | ~920 mil. KM |
+
+Jedinične cijene su pretpostavke (u skripti, `KOSTI`); orijentir je brza cesta Bihać – Cazin, ~295 mil. KM
+za ~18 km bez PDV-a i otkupa. Kaljenje je slučajno, pa se cijena između pokretanja razlikuje do ~5–10%.
+Nije uračunato: geologija i klizišta, regulacija Ljubine, Prva transverzala, sam aerodrom. Teren je
+površinski model od 30 m (u šumi viši od tla).
+
 ## Google Places (`12_google_places.py`, opcionalno)
 
 Nearby Search (New) za tipove supermarket, grocery_store, convenience_store, market, food_store u
