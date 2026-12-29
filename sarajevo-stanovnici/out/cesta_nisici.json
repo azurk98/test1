@@ -1,0 +1,60 @@
+{
+ "varijante": {
+  "A uz M18": {
+   "varijanta": "A uz M18",
+   "polazna": "direktno",
+   "duzina_km": 24.5,
+   "tunel_km": 0.1,
+   "vijadukt_km": 0.4,
+   "gradnja_mil_KM": 192,
+   "min_R": 317,
+   "R<250_m_duzine": 0,
+   "max_nagib_pct": 5.0,
+   "zgrada_u_pojasu": 82,
+   "od_toga_>60m2": 53,
+   "iteracija": 3390,
+   "gradnja_4_trake_mil_KM": 332,
+   "do_120m_od_M18_pct": 64,
+   "tuneli_m": [
+    100
+   ],
+   "najvisa_kota": 986,
+   "iskop_mil_m3": 1.45,
+   "nasip_mil_m3": 1.61
+  },
+  "B nova trasa": {
+   "varijanta": "B nova trasa",
+   "polazna": "preko Srednjeg",
+   "duzina_km": 24.4,
+   "tunel_km": 1.8,
+   "vijadukt_km": 1.0,
+   "gradnja_mil_KM": 283,
+   "min_R": 336,
+   "R<250_m_duzine": 0,
+   "max_nagib_pct": 5.0,
+   "zgrada_u_pojasu": 23,
+   "od_toga_>60m2": 14,
+   "iteracija": 3238,
+   "gradnja_4_trake_mil_KM": 507,
+   "do_120m_od_M18_pct": 4,
+   "tuneli_m": [
+    450,
+    650,
+    650
+   ],
+   "najvisa_kota": 988,
+   "iskop_mil_m3": 2.09,
+   "nasip_mil_m3": 2.57
+  }
+ },
+ "jedinicne_cijene_KM": {
+  "osnova_m": 4000.0,
+  "iskop_m3": 14.0,
+  "nasip_m3": 10.0,
+  "tunel_m": 28000.0,
+  "vijadukt_m": 36000.0,
+  "portal": 1500000.0,
+  "zgrada": 400000.0,
+  "strma_padina_m": 3000.0
+ }
+}
