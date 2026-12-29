@@ -533,6 +533,24 @@ PGDS 2021 (JP Ceste FBiH) na M18: Stupari 5.303, Živinice-jug 12.191, Semizovac
 Nije riješeno: obje trase prema Olovu prolaze ispod južnog dijela piste (natkriveni usjek/tunel ili obilazak ~1 km);
 prelomi profila u tunelima (odvodnja); geologija; modernizacija postojećih pruga; vozovi.
 
+## BiH „od nule“: mreža cesta i pruga (`39_mreza_bih.py`, karta `39b_karta_mreza.py`)
+
+Samo stanovništvo (WorldPop 2026, 3,13 mil.; 43 čvora) i reljef (GLO-90), bez postojećih puteva u BiH; autoputevi u susjednim
+državama su zadani kao postojeći. Gravitacija (t + 25)⁻² skalirana na brojač Stupari; pohlepni izbor veza po koristi/trošku.
+
+| etapa | km | cijena bez PDV-a |
+|---|---|---|
+| najveća korist (Sarajevo – Zenica – Zavidovići, pa krakovi Doboj/Banja Luka i Tuzla/Bijeljina; Travnik – Bugojno) | ~458 | 8,6 mlrd. KM |
+| veza s morem i EU (dodato odlukom: Mostar – Ploče, Derventa – Sl. Brod, Gradiška) | ~252 | 3,3 mlrd. |
+| povezivanje ostalih gradova iznad 38.000 st. | ~414 | 4,7 mlrd. |
+| **ceste ukupno** (209 km s četiri trake, ostalo 2+1) | **1.124** | **16,5 mlrd.** |
+| pruge (jednokolosiječne) | 1.181 | 20,9 mlrd. |
+
+86% stanovnika je do 30 min od čvora na mreži cesta. Izvan ostaju Trebinje, Goražde, Foča, Višegrad, Vlasenica, Srebrenica, Drvar.
+Korist/trošak glavnih cesta je ~0,9 (uz pretpostavku da se korist prosječno udvostruči kroz 30 godina), cijele mreže ~0,7. Direktna cesta
+Sarajevo – Olovo – Tuzla pored stabla preko Zavidovića ima 0,58, a pruga na tom pravcu ulazi u mrežu. Pruge uz prag 0,8 i
+0,45 KM koristi po putničkom km; izbor pruga je osjetljiv na te pretpostavke. Teret, turizam i entitetske granice nisu u modelu.
+
 ## Google Places (`12_google_places.py`, opcionalno)
 
 Nearby Search (New) za tipove supermarket, grocery_store, convenience_store, market, food_store u

@@ -1,0 +1,336 @@
+{
+ "cvorovi": [
+  {
+   "ime": "Sarajevo",
+   "lon": 18.38,
+   "lat": 43.856,
+   "stanovnika_regije": 422531
+  },
+  {
+   "ime": "Banja Luka",
+   "lon": 17.19,
+   "lat": 44.775,
+   "stanovnika_regije": 225324
+  },
+  {
+   "ime": "Zenica",
+   "lon": 17.91,
+   "lat": 44.203,
+   "stanovnika_regije": 99977
+  },
+  {
+   "ime": "Tuzla",
+   "lon": 18.675,
+   "lat": 44.538,
+   "stanovnika_regije": 133682
+  },
+  {
+   "ime": "Mostar",
+   "lon": 17.808,
+   "lat": 43.343,
+   "stanovnika_regije": 101326
+  },
+  {
+   "ime": "Travnik–Vitez",
+   "lon": 17.72,
+   "lat": 44.18,
+   "stanovnika_regije": 102088
+  },
+  {
+   "ime": "Bijeljina",
+   "lon": 19.215,
+   "lat": 44.757,
+   "stanovnika_regije": 117381
+  },
+  {
+   "ime": "Brčko",
+   "lon": 18.81,
+   "lat": 44.872,
+   "stanovnika_regije": 83969
+  },
+  {
+   "ime": "Bihać",
+   "lon": 15.87,
+   "lat": 44.815,
+   "stanovnika_regije": 48390
+  },
+  {
+   "ime": "Prijedor",
+   "lon": 16.71,
+   "lat": 44.98,
+   "stanovnika_regije": 102891
+  },
+  {
+   "ime": "Živinice",
+   "lon": 18.65,
+   "lat": 44.449,
+   "stanovnika_regije": 121164
+  },
+  {
+   "ime": "Visoko",
+   "lon": 18.18,
+   "lat": 43.99,
+   "stanovnika_regije": 104732
+  },
+  {
+   "ime": "Kakanj",
+   "lon": 18.12,
+   "lat": 44.13,
+   "stanovnika_regije": 40575
+  },
+  {
+   "ime": "Bugojno",
+   "lon": 17.45,
+   "lat": 44.057,
+   "stanovnika_regije": 70607
+  },
+  {
+   "ime": "Sanski Most",
+   "lon": 16.665,
+   "lat": 44.766,
+   "stanovnika_regije": 53719
+  },
+  {
+   "ime": "Doboj",
+   "lon": 18.087,
+   "lat": 44.732,
+   "stanovnika_regije": 63832
+  },
+  {
+   "ime": "Gračanica",
+   "lon": 18.31,
+   "lat": 44.7,
+   "stanovnika_regije": 79223
+  },
+  {
+   "ime": "Cazin",
+   "lon": 15.94,
+   "lat": 44.967,
+   "stanovnika_regije": 103518
+  },
+  {
+   "ime": "Trebinje",
+   "lon": 18.345,
+   "lat": 42.711,
+   "stanovnika_regije": 37814
+  },
+  {
+   "ime": "Gradačac",
+   "lon": 18.427,
+   "lat": 44.88,
+   "stanovnika_regije": 54070
+  },
+  {
+   "ime": "Zavidovići",
+   "lon": 18.145,
+   "lat": 44.446,
+   "stanovnika_regije": 70619
+  },
+  {
+   "ime": "Gradiška",
+   "lon": 17.25,
+   "lat": 45.145,
+   "stanovnika_regije": 61260
+  },
+  {
+   "ime": "Zvornik",
+   "lon": 19.105,
+   "lat": 44.386,
+   "stanovnika_regije": 60049
+  },
+  {
+   "ime": "Livno",
+   "lon": 17.007,
+   "lat": 43.827,
+   "stanovnika_regije": 34539
+  },
+  {
+   "ime": "Tešanj",
+   "lon": 17.99,
+   "lat": 44.612,
+   "stanovnika_regije": 89544
+  },
+  {
+   "ime": "Jajce",
+   "lon": 17.27,
+   "lat": 44.342,
+   "stanovnika_regije": 42952
+  },
+  {
+   "ime": "Goražde",
+   "lon": 18.975,
+   "lat": 43.667,
+   "stanovnika_regije": 33386
+  },
+  {
+   "ime": "Velika Kladuša",
+   "lon": 15.806,
+   "lat": 45.185,
+   "stanovnika_regije": 38183
+  },
+  {
+   "ime": "Modriča",
+   "lon": 18.3,
+   "lat": 44.957,
+   "stanovnika_regije": 48867
+  },
+  {
+   "ime": "Široki Brijeg",
+   "lon": 17.593,
+   "lat": 43.383,
+   "stanovnika_regije": 68607
+  },
+  {
+   "ime": "Derventa",
+   "lon": 17.908,
+   "lat": 44.978,
+   "stanovnika_regije": 65515
+  },
+  {
+   "ime": "Konjic",
+   "lon": 17.96,
+   "lat": 43.652,
+   "stanovnika_regije": 31318
+  },
+  {
+   "ime": "Foča",
+   "lon": 18.775,
+   "lat": 43.505,
+   "stanovnika_regije": 18670
+  },
+  {
+   "ime": "Višegrad",
+   "lon": 19.29,
+   "lat": 43.783,
+   "stanovnika_regije": 17125
+  },
+  {
+   "ime": "Drvar",
+   "lon": 16.383,
+   "lat": 44.374,
+   "stanovnika_regije": 13735
+  },
+  {
+   "ime": "Čapljina",
+   "lon": 17.7,
+   "lat": 43.115,
+   "stanovnika_regije": 74079
+  },
+  {
+   "ime": "Tomislavgrad",
+   "lon": 17.225,
+   "lat": 43.716,
+   "stanovnika_regije": 42391
+  },
+  {
+   "ime": "Gacko",
+   "lon": 18.535,
+   "lat": 43.167,
+   "stanovnika_regije": 15238
+  },
+  {
+   "ime": "Kladanj",
+   "lon": 18.69,
+   "lat": 44.226,
+   "stanovnika_regije": 23227
+  },
+  {
+   "ime": "Vlasenica",
+   "lon": 18.94,
+   "lat": 44.182,
+   "stanovnika_regije": 32531
+  },
+  {
+   "ime": "Mrkonjić Grad",
+   "lon": 17.085,
+   "lat": 44.417,
+   "stanovnika_regije": 22682
+  },
+  {
+   "ime": "Srebrenica–Bratunac",
+   "lon": 19.33,
+   "lat": 44.18,
+   "stanovnika_regije": 25059
+  },
+  {
+   "ime": "Orašje",
+   "lon": 18.69,
+   "lat": 45.03,
+   "stanovnika_regije": 30979
+  }
+ ],
+ "vremena_min": {
+  "Sarajevo – Banja Luka": [
+   203,
+   134
+  ],
+  "Sarajevo – Tuzla": [
+   130,
+   88
+  ],
+  "Sarajevo – Mostar": [
+   135,
+   63
+  ],
+  "Sarajevo – Bihać": [
+   305,
+   246
+  ],
+  "Sarajevo – Zenica": [
+   78,
+   38
+  ],
+  "Sarajevo – Bijeljina": [
+   178,
+   126
+  ],
+  "Sarajevo – Split": [
+   225,
+   163
+  ],
+  "Sarajevo – Beograd": [
+   226,
+   167
+  ],
+  "Sarajevo – Zagreb": [
+   328,
+   235
+  ],
+  "Sarajevo – Trebinje": [
+   201,
+   164
+  ],
+  "Banja Luka – Tuzla": [
+   151,
+   100
+  ],
+  "Banja Luka – Bihać": [
+   139,
+   112
+  ],
+  "Banja Luka – Mostar": [
+   249,
+   197
+  ],
+  "Tuzla – Mostar": [
+   263,
+   151
+  ]
+ },
+ "ceste": {
+  "km": 1124,
+  "mlrd_KM": 16.5,
+  "do_30min": 0.864
+ },
+ "cijena_po_etapama_mil": {
+  "isplativost": 8588,
+  "povezanost": 4665,
+  "veza s morem i EU": 3255
+ },
+ "km_4_trake": 209,
+ "pruge": {
+  "km": 1181,
+  "mlrd_KM": 20.9,
+  "do_30min": 0.777
+ }
+}
